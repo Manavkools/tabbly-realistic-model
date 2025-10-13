@@ -1,11 +1,11 @@
-torch==2.4.0
+torch>=2.5.1
 transformers>=4.35.0
-accelerate==1.0.1
+accelerate>=1.9.0
 datasets==3.0.1
 librosa==0.10.2.post1
 soundfile==0.12.1
 numpy==1.26.4
 requests==2.32.3
 runpod==1.7.3
-huggingface_hub==0.25.1
+huggingface_hub>=0.26.0
 safetensors>=0.3.0
